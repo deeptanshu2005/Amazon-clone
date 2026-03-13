@@ -1,0 +1,27 @@
+.ripun{
+    height:100px;
+    width:100px;
+    background-color: blue;
+    border-radius: 50%;
+    animation:loader 2s ease-in 0s infinite normal;
+    border: 8px solid  gray;
+    border-top:8px solid black;
+
+}
+.light{
+    height:100px;
+    width:100px;
+    background-color: green;
+    border:3px solid black;
+    animation: blink 0.25s ease-in infinite normal;
+}
+@keyframes loader{
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+}
+@keyframes blink{
+    from{background-color: blue;}
+    to {
+        background-color: yellowgreen;
+    }
+}

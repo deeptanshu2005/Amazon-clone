@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Status Flow</title>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background: #f1f4ff;
+        }
+
+        .container {
+            max-width: 420px;
+            margin: 30px auto 80px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #3f51b5;
+        }
+
+        .status-step {
+            display: flex;
+            align-items: center;
+            padding: 12px;
+            border-left: 4px solid #ccc;
+            margin: 10px 0;
+            background: #f9f9f9;
+            border-radius: 8px;
+        }
+
+        .status-step.active {
+            border-left-color: #4CAF50;
+            background: #eafbe8;
+        }
+
+        .status-step.completed {
+            border-left-color: #3f51b5;
+            background: #e6e9ff;
+        }
+
+        .status-step span {
+            margin-left: 10px;
+            font-size: 15px;
+        }
+
+        .footer-btn {
+            position: fixed;
+            bottom: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #3f51b5;
+            color: #fff;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .footer-btn:hover {
+            background: #2c3a94;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Report Status</h2>
+
+        <div class="status-step completed">
+            <span>📤 Uploading</span>
+        </div>
+
+        <div class="status-step completed">
+            <span>📨 Submitted</span>
+        </div>
+
+        <div class="status-step active">
+            <span>🤖 Under AI Review</span>
+        </div>
+
+        <div class="status-step">
+            <span>✔️ Verified</span>
+        </div>
+
+        <div class="status-step">
+            <span>📩 Challan Issued</span>
+        </div>
+
+        <div class="status-step">
+            <span>⚠️ Disputed</span>
+        </div>
+
+        <div class="status-step">
+            <span>📝 Resolved / Closed</span>
+        </div>
+
+        <div class="status-step">
+            <span>📦 Archived</span>
+        </div>
+    </div>
+
+    <!-- Footer Button -->
+    <a href="dashboard.html" class="footer-btn">⬅ Back to Dashboard</a>
+
+</body>
+</html>

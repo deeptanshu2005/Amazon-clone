@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rewards & Status</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: url("reward_status.jpg");
+            background-size: cover;
+        }
+
+        .app {
+            max-width: 390px;
+            margin: auto;
+            background: #fff;
+            min-height: 100vh;
+            padding-bottom: 20px;
+        }
+
+        /* Header */
+        .header {
+            background: #3f51b5;
+            color: white;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: 600;
+            text-align: center;
+            position: relative;
+        }
+
+        .back-btn {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* Card styling */
+        .card {
+            margin: 15px;
+            padding: 15px;
+            border-radius: 12px;
+            background: #f7f7f7;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.08);
+        }
+
+        .level-row {
+            display: flex;
+            align-items: center;
+        }
+
+        .shield {
+            font-size: 32px;
+            margin-right: 10px;
+        }
+
+        .progress-bar {
+            height: 8px;
+            background: #ddd;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+
+        .progress {
+            height: 8px;
+            background: #4CAF50;
+            border-radius: 4px;
+            width: 0%;
+        }
+
+        .level-info {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: #555;
+        }
+
+        .hint {
+            font-size: 12px;
+            color: #777;
+            margin-top: 10px;
+        }
+
+        .steps {
+            padding-left: 20px;
+        }
+
+        .status-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 0;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .report-btn {
+            margin: 15px;
+            width: calc(100% - 30px);
+            padding: 12px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .report-btn:hover {
+            background: #45a049;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Header -->
+    <div class="header">
+        <span class="back-btn" onclick="goToDashboard()">← Back</span>
+        Rewards & Status
+    </div>
+
+    <!-- Level Card -->
+    <div class="card">
+        <div class="level-row">
+            <div class="shield">🛡</div>
+            <div>
+                <h3 id="levelTitle">Level 1 – Beginner</h3>
+                <p>Points: <span id="pointsValue">0</span></p>
+            </div>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress" id="progressBar" style="width: 0%"></div>
+        </div>
+
+        <div class="level-info">
+            <span id="nextLevelTitle">Next Level: Novice</span>
+            <span id="pointsRange">0 / 100</span>
+        </div>
+
+        <p class="hint">
+            Earn points by reporting valid traffic violations
+        </p>
+    </div>
+
+    <!-- Ranking Card -->
+    <div class="card">
+        <h4>🏆 Current Rank</h4>
+
+        <div id="rankDisplay" style="font-size: 20px; font-weight: 600; margin-top: 10px;">
+            Beginner 🥉
+        </div>
+
+        <p class="hint">Report more to level up your rank!</p>
+
+        <ul class="steps">
+            <li><strong>Beginner</strong> – 0 to 100 pts 🥉</li>
+            <li><strong>Novice</strong> – 101 to 300 pts 🥈</li>
+            <li><strong>Intermediate</strong> – 301 to 600 pts 🏅</li>
+            <li><strong>Expert</strong> – 601 to 1000 pts 🏆</li>
+            <li><strong>Legend</strong> – 1000+ pts 👑</li>
+        </ul>
+    </div>
+
+    <!-- How it works -->
+    <div class="card">
+        <h4>✏️ How it works:</h4>
+        <ul class="steps">
+            <li>✔ Capture a traffic violation</li>
+            <li>✔ Submit it through the app</li>
+            <li>✔ If verified, you earn points</li>
+            <li>✔ Points unlock rewards & ranks</li>
+        </ul>
+    </div>
+
+    <!-- My Rewards -->
+    <div class="card">
+        <h4>🎁 My Rewards</h4>
+        <p><strong>No rewards yet</strong></p>
+        <p class="sub-text">
+            Start reporting to earn points and rewards
+        </p>
+    </div>
+
+    <!-- Report Status -->
+    <div class="card">
+        <h4>📄 Report Status</h4>
+        <div class="status-row">
+            <span>Submitted</span><span>0</span>
+        </div>
+        <div class="status-row">
+            <span>In Review</span><span>0</span>
+        </div>
+        <div class="status-row">
+            <span>Approved</span><span>0</span>
+        </div>
+    </div>
+
+    <!-- Action Button -->
+    <button class="report-btn" onclick="goToReport()">+ Report a Violation</button>
+
+</div>
+
+<script>
+
+    // Example backend value
+    let points = 0;
+
+    function updateRank() {
+        let rank = "";
+        
+        if(points >= 1000) rank = "Legend 👑";
+        else if(points >= 600) rank = "Expert 🏆";
+        else if(points >= 300) rank = "Intermediate 🏅";
+        else if(points >= 100) rank = "Novice 🥈";
+        else rank = "Beginner 🥉";
+
+        document.getElementById("rankDisplay").innerHTML = rank;
+        document.getElementById("pointsValue").innerText = points;
+    }
+
+    updateRank();
+
+    function goToDashboard() {
+        window.location.href = 'dashboard.html';
+    }
+
+    function goToReport() {
+        window.location.href = 'report.html';
+    }
+
+</script>
+
+</body>
+</html>

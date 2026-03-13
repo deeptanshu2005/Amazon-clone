@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sadak Sipahi Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+   
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Header -->
+    <div class="header">
+        Sadak Sipahi
+        <button class="sos-btn" onclick="goTo('sos.html')">🚨 SOS</button>
+    </div>
+
+    <!-- Action Cards -->
+    <div class="card report" onclick="goTo('report.html')">
+        <div class="icon">📷</div>
+        <h3>TAP TO REPORT ISSUE</h3>
+        <p>Take a photo of the problem</p>
+    </div>
+     
+    <div class="card manual" onclick="goTo('manual.html')">
+    <div class="icon">✍️</div>
+    <h3>ENTER DETAILS MANUALLY</h3>
+    <p>Submit report without photo</p>
+    </div>
+
+    <div class="card violation" onclick="goTo('status1.html')">
+        <div class="icon">⚠️</div>
+        <h3>STATUS </h3>
+        <p>Track reports & rewards</p>
+    </div>
+
+    <div class="card geo" onclick="goTo('geo-report.html')" id="geo">
+        <div class="icon">📍</div>
+        <h3>GEO-TAGGED HEATMAP </h3>
+        <p>Report issues with location</p>
+    </div>
+    <!-- New Card: Enter Details Manually -->
+    
+
+    <!-- Quick Links -->
+    <h4 class="section-title">Quick Access</h4>
+
+    <div class="quick-links">
+        <div class="quick-card" onclick="goTo('traffic-rules.html')">🚦<br>Traffic Rules</div>
+        <div class="quick-card" onclick="goTo('faq.html')">❓<br>FAQ</div>
+        <div class="quick-card" onclick="goTo('support.html')">📞<br>Help & Support</div>
+    </div>
+
+    <!-- Recent Activity -->
+    <h4 class="section-title">Recent Activity</h4>
+
+    <div class="activity">
+        <span>⚡Over Speed </span>
+        <p>(Detected : 90Km/Hr)</p>
+        <span class="status pending">Pending</span>
+    </div>
+
+    <div class="activity">
+        <span>🗑 Without Helmet</span>
+        <span class="status review">In Review</span>
+    </div>
+
+    <div class="activity">
+        <span>🚦 Broken Traffic Light</span>
+        <span class="status resolved">Resolved</span>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div class="bottom-nav">
+        <div class="nav-item active" onclick="goTo('dashboard.html')">🏠<br>Home</div>
+        <div class="nav-item" onclick="goTo('reward.html')">🏆<br>Rewards</div>
+        <div class="nav-item" onclick="goTo('report1.html')">📄<br>Reports</div>
+        <div class="nav-item" onclick="goTo('profile.html')">👤<br>Profile</div>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

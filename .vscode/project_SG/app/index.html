@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sadak Sipahi Login</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JS -->
+    <script src="app.js"></script>
+</head>
+<body>
+
+<div class="login-container">
+
+    <div class="login-card">
+        <h2 class="title">Sadak Sipahi</h2>
+        <p class="subtitle">Citizen Traffic Safety App</p>
+
+        <!-- Role Selection -->
+        <div class="role-selection">
+            <label class="role-box">
+                <input type="radio" name="role" value="user" checked>
+                <span>👤 User</span>
+            </label>
+            <label class="role-box">
+                <input type="radio" name="role" value="admin">
+                <span>🛡 Admin</span>
+            </label>
+        </div>
+
+        <!-- Login Inputs -->
+        <input type="text" placeholder="Mobile Number">
+        <input type="password" placeholder="Password">
+
+        <!-- Forgot Password -->
+        <div class="options">
+            <a href="forgot-password.html" class="link">Forgot Password?</a>
+        </div>
+
+        <!-- Login Button -->
+        <button onclick="login()">Login</button>
+
+        <!-- Create Account -->
+        <p class="create-account">
+            Don’t have an account?
+            <a href="register.html" class="link">Create New Account</a>
+        </p>
+
+        <p class="footer-text">© 2025 Sadak Sipahi</p>
+    </div>
+
+</div>
+
+</body>
+</html>

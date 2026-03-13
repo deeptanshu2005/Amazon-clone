@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        .profile-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-header img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .profile-header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .profile-header p {
+            color: #666;
+        }
+
+        .profile-info {
+            margin-bottom: 30px;
+        }
+
+        .profile-info div {
+            margin-bottom: 15px;
+        }
+
+        .profile-info label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .profile-info span {
+            color: #333;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .back-button {
+            background-color: #007BFF;
+        }
+
+        .back-button:hover {
+            background-color: #0056b3;
+        }
+
+        .logout-button {
+            background-color: #DC2626; /* red */
+        }
+
+        .logout-button:hover {
+            background-color: #991B1B;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="profile-header">
+            <img src="namita.jpg" alt="Profile Picture">
+            <h1>Namita</h1>
+        </div>
+
+        <div class="profile-info">
+            <div>
+                <label>Email:</label>
+                <span>johndoe@example.com</span>
+            </div>
+            <div>
+                <label>Phone:</label>
+                <span>+1 234 567 890</span>
+            </div>
+            <div>
+                <label>Address:</label>
+                <span>123 Main Street, City, Country</span>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <a href="dashboard.html" class="button back-button">Back to Dashboard</a>
+            <a href="index.html" class="button logout-button">Logout</a>
+        </div>
+    </div>
+
+</body>
+</html>

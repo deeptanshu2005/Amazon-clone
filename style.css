@@ -1,0 +1,66 @@
+#outer{
+    height:500px;
+    width:150px;
+    border:2px solid black;
+    background-color: black;
+}
+#r{
+ 
+    
+height:100px;
+width:100px;
+background-color:blue;
+margin-left:20px;
+margin-right:20px;
+border-radius:50%;
+h3{
+    text-align: center;
+}
+animation: change 2s ease-out 3s infinite normal;
+
+}
+#y{
+ 
+    
+    height:100px;
+    width:100px;
+    background-color:rgb(252, 252, 6);
+    margin-left:20px;
+    margin-right:20px;
+    margin-top: 40px;
+    border-radius:50%;
+    h3{
+        text-align: center;
+    }
+    
+    animation: ripun 2s ease-out 4s infinite normal;
+    
+    }#g{
+ 
+    
+        height:100px;
+        width:100px;
+        background-color:rgb(14, 231, 14);
+        margin-left:20px;
+        margin-right:20px;
+        margin-top:60px;
+        border-radius:50%;
+        h3{
+            text-align: center;
+        }
+        animation: chikun 2s ease-out 6s infinite normal;
+        
+        }
+        @keyframes change{
+            from{background-color: red;}
+            to{background-color: green;}
+        }
+        @keyframes ripun{
+            from{background-color: yellow;}
+            to{background-color: red;}
+        }
+        @keyframes chikun{
+            from{background-color:red;}
+            to{background-color: yellow;}
+        }
+        

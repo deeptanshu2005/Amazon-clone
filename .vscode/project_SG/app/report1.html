@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Reports | Sadak Sipahi</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: url("report.jpg");
+            background-size: cover;
+        }
+
+        .app {
+            max-width: 390px;
+            margin: auto;
+            background: #fff;
+            min-height: 100vh;
+        }
+
+        /* Header */
+        .header {
+            background: #3f51b5;
+            color: white;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: 600;
+            text-align: center;
+            position: relative;
+        }
+
+        .back-btn {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        /* Report Card */
+        .report-card {
+            margin: 15px;
+            padding: 15px;
+            border-radius: 12px;
+            background: #f7f7f7;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.08);
+        }
+
+        .report-card h3 {
+            margin: 0 0 8px;
+            font-size: 16px;
+            color: #333;
+        }
+
+        .report-card p {
+            font-size: 14px;
+            color: #555;
+            margin: 4px 0;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            color: white;
+            font-weight: 600;
+        }
+
+        .pending { background: orange; }
+        .review { background: red; }
+        .resolved { background: green; }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #777;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Header -->
+    <div class="header">
+        <a href="dashboard.html" class="back-btn">← Back</a>
+        📄 My Reports
+    </div>
+
+    <!-- Sample Reports -->
+    <div class="report-card">
+        <h3>🚧 Pothole on Main St.</h3>
+        <p><strong>Date:</strong> 2025-12-15</p>
+        <p><strong>Location:</strong> Main Street, Sector 12</p>
+        <p><strong>Status:</strong> <span class="status pending">Pending</span></p>
+    </div>
+
+    <div class="report-card">
+        <h3>🗑 Without Helmet</h3>
+        <p><strong>Date:</strong> 2025-12-14</p>
+        <p><strong>Location:</strong> Park Lane</p>
+        <p><strong>Status:</strong> <span class="status review">In Review</span></p>
+    </div>
+
+    <div class="report-card">
+        <h3>🚦 Broken Traffic Light</h3>
+        <p><strong>Date:</strong> 2025-12-12</p>
+        <p><strong>Location:</strong> Crossroad 5th Avenue</p>
+        <p><strong>Status:</strong> <span class="status resolved">Resolved</span></p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        © 2025 Sadak Sipahi | Drive Safe 🚔
+    </div>
+
+</div>
+
+</body>
+</html>

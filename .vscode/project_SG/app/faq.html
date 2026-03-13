@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Section</title>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #eef2ff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .faq-container {
+            width: 90%;
+            max-width: 600px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 20px 20px 70px 20px; /* Extra space for footer button */
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        h2 {
+            text-align: center;
+            color: #3f51b5;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 12px 0;
+            background: rgba(255, 255, 255, 0.9);
+            text-align: center;
+            border-top: 1px solid #ccc;
+        }
+
+        .back-btn {
+            background: #3f51b5;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .back-btn:hover {
+            background: #2e3d94;
+        }
+
+        details {
+            border: 1px solid #ddd;
+            padding: 12px;
+            border-radius: 8px;
+            margin: 10px 0;
+            background: #f9f9f9;
+            cursor: pointer;
+        }
+
+        summary {
+            font-size: 16px;
+            font-weight: 600;
+            color: #333;
+            list-style: none;
+        }
+
+        details[open] {
+            background: #eaf1ff;
+            border-color: #3f51b5;
+        }
+
+        details p {
+            margin-top: 8px;
+            font-size: 15px;
+            color: #444;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="faq-container">
+        <h2>Frequently Asked Questions (FAQ)</h2>
+
+        <details>
+            <summary>❓ What is Sadak Sipahi?</summary>
+            <p>Sadak Sipahi is a citizen-powered traffic violation reporting app that helps report offenses with proof.</p>
+        </details>
+
+        <details>
+            <summary>❓ Is my identity kept anonymous?</summary>
+            <p>Yes, user identity remains fully private unless legally required.</p>
+        </details>
+
+        <details>
+            <summary>❓ Can I track the status of my report?</summary>
+            <p>Yes, you can check status such as Submitted, AI Review, Verified, Challan Issued, and more.</p>
+        </details>
+
+        <details>
+            <summary>❓ What if the challan is issued incorrectly?</summary>
+            <p>The case can be disputed and reviewed again before final decision.</p>
+        </details>
+
+        <details>
+            <summary>❓ Do I earn rewards for reporting?</summary>
+            <p>Yes, verified reports earn points and unlock ranks & rewards.</p>
+        </details>
+
+    </div>
+
+    <footer>
+        <a href="dashboard.html" class="back-btn">⬅ Back to Dashboard</a>
+    </footer>
+
+</body>
+</html>

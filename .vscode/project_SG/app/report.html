@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Capture Violation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="report.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Header -->
+    <div class="header">
+        ← Sadak Sipahi
+    </div>
+
+    <!-- Camera Preview -->
+    <div class="camera-container">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="canvas"></canvas>
+
+        <!-- Capture Button -->
+        <button class="capture-btn" onclick="captureAndGo()">
+            📷
+        </button>
+    </div>
+    <div class="footer">
+        <button class="back-dashboard" onclick="goToDashboard()">← Go Back</button>
+    </div>
+
+    
+</div>
+
+<script src="report.js"></script>
+<script src="app.js"></script>
+<script>
+    function goToDashboard() {
+        window.location.href = 'dashboard.html';
+    }
+</script>    
+</body>
+</html>
